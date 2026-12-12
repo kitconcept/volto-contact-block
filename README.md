@@ -143,6 +143,12 @@ Generate translation files for Plone and Volto with ease:
 make i18n
 ```
 
+## Credits
+
+<img alt="Deutsches Zentrum für Luft- und Raumfahrt" src="https://github.com/kitconcept/volto-contact-block/raw/main/dlr.svg" width="230px" />
+
+The development of this add-on has been kindly sponsored by the [German Aerospace Center (DLR)](https://dlr.de).
+
 ## Credits and acknowledgements 🙏
 
 Generated using [Cookieplone (0.9.10)](https://github.com/plone/cookieplone) and [cookieplone-templates (96574af)](https://github.com/plone/cookieplone-templates/commit/96574af4136cae375cc74be36daed12df6ed6f82) on 2025-12-08 19:18:17.165395. A special thanks to all contributors and supporters!
